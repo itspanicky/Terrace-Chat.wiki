@@ -1,8 +1,8 @@
-Welcome to the Terrace-Chat wiki!
+Welcome to the Terrace Chat wiki!
 
-# ummblr Design Documents
+# Terrace Chat Design Documents
 
-[ummblr Live]()
+[Terrace Chat Live]()
 
 + [MVP list](mvp-list)
 + [Schema](schema)
